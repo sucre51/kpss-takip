@@ -1,5 +1,6 @@
 [
-{"kurum":"ÖRNEK İLAN - Test Amaçlı (Lisans)","tarih":"Örnek tarih","aciklama":"Bu gerçek bir ilan değildir, sitenin çalıştığını test etmek içindir.","link":"https://www.ilan.gov.tr","turler":["P3"],"minPuan":70,"maxYas":35,"ehliyet":""},
-{"kurum":"ÖRNEK İLAN - Test Amaçlı (Önlisans)","tarih":"Örnek tarih","aciklama":"Bu gerçek bir ilan değildir, test içindir.","link":"https://kariyerkapisi.cbiko.gov.tr","turler":["P93"],"minPuan":65,"maxYas":30,"ehliyet":"B"},
-{"kurum":"ÖRNEK İLAN - Test Amaçlı (Lise)","tarih":"Örnek tarih","aciklama":"Bu gerçek bir ilan değildir, test içindir.","link":"https://www.osym.gov.tr","turler":["P94"],"minPuan":60,"maxYas":40,"ehliyet":""}
+{"kurum":"ÖRNEK İLAN - Test (Lisans)","tarih":"Örnek tarih","aciklama":"Bu gerçek bir ilan değildir, test içindir.","link":"https://www.ilan.gov.tr","turler":["P3"],
+"sartlar":["Lisans mezunuyum","35 yaşını doldurmadım","KPSS P3 puanım 70 ve üzeri"]},
+{"kurum":"ÖRNEK İLAN - Test (Önlisans)","tarih":"Örnek tarih","aciklama":"Bu gerçek bir ilan değildir, test içindir.","link":"https://kariyerkapisi.cbiko.gov.tr","turler":["P93"],
+"sartlar":["Önlisans mezunuyum","B sınıfı ehliyetim var","30 yaşını doldurmadım"]}
 ]
