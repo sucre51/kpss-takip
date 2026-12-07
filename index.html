@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KPSS Alım Takip</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="giris" class="kutu">
+<h1>KPSS Alım Takip</h1>
+<label>Kullanıcı adı</label><input id="kAdi">
+<label>Şifre</label><input id="sifre" type="password">
+<button onclick="girisYap()">Giriş Yap</button>
+<button onclick="kayitOl()">Kayıt Ol</button>
+</div>
+<div id="profil" class="kutu gizli">
+<h2>Bilgileriniz</h2>
+<label>Puan türü</label>
+<select id="tur"><option>P3</option><option>P93</option><option>P94</option></select>
+<label>Puanınız</label><input id="puan" type="number" step="0.01">
+<label>Yaşınız</label><input id="yas" type="number">
+<label>Ehliyet</label>
+<select id="ehliyet"><option>Yok</option><option>B</option><option>C</option><option>D</option><option>E</option></select>
+<button onclick="profilKaydet()">Kaydet ve İlanları Göster</button>
+</div>
+<div id="liste" class="kutu gizli">
+<h2>Size Özel Alımlar</h2>
+<div id="ilanlar"></div>
+<p class="link" onclick="profilAc()">Bilgilerimi düzenle</p>
+<p class="link" onclick="cikis()">Çıkış yap</p>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
